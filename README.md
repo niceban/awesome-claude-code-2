@@ -11,6 +11,7 @@ Claude Code is Anthropic's agentic coding assistant that lives in your terminal,
 English | [简体中文](README-CN.md)
 
 ## 📋 Table of Contents
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 - [Official Repositories](#official-repositories)
 - [Core Extensions & Integrations](#core-extensions--integrations)
